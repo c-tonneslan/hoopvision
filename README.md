@@ -1,5 +1,7 @@
 # hoopvision
 
+[![CI](https://github.com/c-tonneslan/hoopvision/actions/workflows/ci.yml/badge.svg)](https://github.com/c-tonneslan/hoopvision/actions/workflows/ci.yml)
+
 A shot quality model for NBA field goal attempts. Given where on the floor a shot was taken, what type it was, and the game state, what's the probability it goes in? Three regular seasons of play-by-play (2021-22 through 2023-24), about 672k shots, hooked through duckdb / pandas and modeled with XGBoost.
 
 Data is the public [hoopR-nba-data](https://github.com/sportsdataverse/hoopR-nba-data) mirror, which packages ESPN's play-by-play into one parquet per season.
