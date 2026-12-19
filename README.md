@@ -86,3 +86,7 @@ tests/test_smoke.py       smoke + the no-leak regression test
 ## Caveats
 
 The big one is no shooter and no defender. With shooter as a fixed effect (basically per-player FG% over expected) you'd pick up another 0.03-0.04 of AUC. With defender distance (which Second Spectrum publishes but ESPN's free feed doesn't) you'd be closing in on the published xQ benchmarks. Adding shot clock (separate from game clock) and play type (catch-and-shoot vs off-the-dribble) would help too.
+
+## License
+
+MIT
