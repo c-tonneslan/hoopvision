@@ -1,10 +1,13 @@
 """Filter pbp -> field-goal attempts with court coordinates.
 
 We compute:
-  - shot_distance (feet from the hoop nearest the offense)
-  - shot_angle    (degrees from baseline, 90 = straight on)
-  - is_three      (binary, derived from score_value or distance fallback)
-  - shot_type     (jumper / drive / layup / dunk / hook / tip)
+  - distance      (feet from the hoop nearest the offense)
+  - angle         (degrees from baseline, 90 = straight on)
+  - is_three      (binary, from court geometry only: beyond 22 ft in the
+                   corners (|y| > 22), beyond 23.75 ft above the break.
+                   Never from score_value, which is 0 on misses and would
+                   leak the outcome.)
+  - shot_type     (jumper / layup / dunk / hook / tip / other)
   - clock         (seconds remaining in the game)
   - margin        (score differential from shooting team's POV)
 """
